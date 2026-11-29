@@ -1,13 +1,10 @@
 {
- "updated": "2026-11-29T08:17+01:00",
+ "updated": "2026-11-29T17:25+01:00",
  "date": "2026-12-02",
- "reasons": [
-  "gūsiai iki 20 m/s"
+ "reasons": [],
+ "notes": [
+  "orų prognozės gauti nepavyko (URLError)"
  ],
- "notes": [],
- "wind": 15,
- "gust": 20,
- "feels": 0,
  "alerts": [],
  "boats": [
   {
@@ -16,5 +13,5 @@
    "cancelled": false
   }
  ],
- "verdict": "bad"
+ "verdict": "ok"
 }
