@@ -1,17 +1,12 @@
 {
- "updated": "2026-12-02T00:49+01:00",
+ "updated": "2026-12-02T20:13+01:00",
  "date": "2026-12-02",
  "reasons": [],
- "notes": [
-  "orų prognozės gauti nepavyko (URLError)"
- ],
+ "notes": [],
+ "wind": 10,
+ "gust": 16,
+ "feels": 0,
  "alerts": [],
- "boats": [
-  {
-   "time": "09:20",
-   "to": "Dyrøy kai",
-   "cancelled": false
-  }
- ],
- "verdict": "ok"
+ "boats": [],
+ "verdict": "warn"
 }
