@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-09T02:39+01:00",
+ "updated": "2026-12-09T14:37+01:00",
  "date": "2026-12-09",
  "reasons": [],
  "notes": [],
  "wind": 12,
- "gust": 16,
- "feels": -1,
+ "gust": 17,
+ "feels": 0,
  "alerts": [
   {
    "level": "yellow",
-   "event": "Kuling"
+   "event": "Storm"
   }
  ],
- "boats": [
-  {
-   "time": "09:20",
-   "to": "Dyrøy kai",
-   "cancelled": false
-  }
- ],
+ "boats": [],
  "verdict": "warn"
 }
