@@ -1,14 +1,17 @@
 {
- "updated": "2026-12-15T08:57+01:00",
+ "updated": "2026-12-16T04:26+01:00",
  "date": "2026-12-16",
- "reasons": [
-  "gūsiai iki 23 m/s"
- ],
+ "reasons": [],
  "notes": [],
- "wind": 16,
- "gust": 23,
- "feels": -3,
- "alerts": [],
+ "wind": 13,
+ "gust": 19,
+ "feels": -2,
+ "alerts": [
+  {
+   "level": "yellow",
+   "event": "Kuling"
+  }
+ ],
  "boats": [
   {
    "time": "09:20",
@@ -16,5 +19,5 @@
    "cancelled": false
   }
  ],
- "verdict": "bad"
+ "verdict": "warn"
 }
