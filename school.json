@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:41+01:00",
+ "updated": "2026-12-16T23:22+01:00",
  "date": "2026-12-16",
  "reasons": [
   "gūsiai iki 24 m/s"
@@ -8,12 +8,7 @@
  "wind": 16,
  "gust": 24,
  "feels": -5,
- "alerts": [
-  {
-   "level": "yellow",
-   "event": "Kuling"
-  }
- ],
+ "alerts": [],
  "boats": [],
  "verdict": "bad"
 }
