@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-18T16:29+01:00",
+ "updated": "2026-12-18T20:57+01:00",
  "date": "2026-12-23",
- "reasons": [
-  "gūsiai iki 22 m/s"
- ],
+ "reasons": [],
  "notes": [],
- "wind": 13,
- "gust": 22,
- "feels": -2,
+ "wind": 8,
+ "gust": 13,
+ "feels": 1,
  "alerts": [],
  "boats": [
   {
@@ -16,5 +14,5 @@
    "cancelled": false
   }
  ],
- "verdict": "bad"
+ "verdict": "ok"
 }
