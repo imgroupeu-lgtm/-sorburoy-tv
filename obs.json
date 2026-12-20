@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T19:34:42+00:00",
+ "updated": "2026-12-20T22:48:56+00:00",
  "stations": [
   {
    "id": "SN71850",
    "name": "Halten fyr",
-   "speed": 6.3,
-   "time": "2026-12-20T19:30:00.000Z",
-   "gust": 9.4,
-   "dir": 178,
-   "temp": 7
+   "speed": 9.8,
+   "time": "2026-12-20T22:40:00.000Z",
+   "gust": 12.2,
+   "dir": 208,
+   "temp": 7.5
   },
   {
    "id": "SN65930",
    "name": "Bogøya",
-   "speed": 4.5,
-   "time": "2026-12-20T19:31:00.000Z",
-   "gust": 5.4,
+   "speed": 5.2,
+   "time": "2026-12-20T22:41:00.000Z",
+   "gust": 7.9,
    "errors": [
     "max(wind_speed_of_gust PT1H): HTTP 412 {\n  \"@context\" : \"https://frost.met.no/schema\",\n  \"@type\" : \"ErrorResponse\",\n  \"apiVersion\" : \"v0\",\n  \"license\" : \"https://creativecommons.org/licenses/by/3.0/n"
    ],
-   "dir": 230,
-   "temp": 7.9
+   "dir": 266,
+   "temp": 6.6
   }
  ]
 }
