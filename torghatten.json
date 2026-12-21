@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21T01:42Z",
+ "updated": "2026-12-21T07:54Z",
  "source": "https://www.torghatten.no/en/our-routes/deviations",
- "announcements_total": 11,
- "items": []
+ "announcements_total": 16,
+ "items": [
+  {
+   "line": "Dyrøy - Øyrekken",
+   "type": "InformationForTravellers",
+   "text": "Juleruter fra 24. desember.\nJuleruter for buss, trikk, hurtigbåt, ferge og bestillingstransport fra 24. desember. Se atb.no/helligdagsruter.",
+   "updated": "2026-12-21T07:48:01.452516Z",
+   "departures": []
+  },
+  {
+   "line": "Dyrøy - Mausundvær - Sula ferjekai",
+   "type": "InformationForTravellers",
+   "text": "Juleruter fra 24. desember.\nJuleruter for buss, trikk, hurtigbåt, ferge og bestillingstransport fra 24. desember. Se atb.no/helligdagsruter.",
+   "updated": "2026-12-21T07:48:57.945860Z",
+   "departures": []
+  }
+ ]
 }
