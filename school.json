@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-23T04:38+01:00",
+ "updated": "2026-12-23T11:53+01:00",
  "date": "2026-12-23",
  "reasons": [],
  "notes": [],
- "wind": 10,
- "gust": 14,
+ "wind": 9,
+ "gust": 13,
  "feels": 0,
  "alerts": [],
- "boats": [
-  {
-   "time": "09:20",
-   "to": "Dyrøy kai",
-   "cancelled": false
-  }
- ],
+ "boats": [],
  "verdict": "ok"
 }
