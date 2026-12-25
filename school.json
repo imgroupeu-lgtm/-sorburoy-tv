@@ -1,11 +1,10 @@
 {
- "updated": "2026-12-25T16:52+01:00",
+ "updated": "2026-12-25T22:00+01:00",
  "date": "2026-12-30",
  "reasons": [],
- "notes": [],
- "wind": 8,
- "gust": 12,
- "feels": -3,
+ "notes": [
+  "orų prognozės gauti nepavyko (HTTPError)"
+ ],
  "alerts": [],
  "boats": [
   {
