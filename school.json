@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T12:38+01:00",
+ "updated": "2026-12-29T20:07+01:00",
  "date": "2026-12-30",
  "reasons": [],
  "notes": [],
- "wind": 11,
- "gust": 17,
- "feels": -4,
+ "wind": 10,
+ "gust": 14,
+ "feels": -3,
  "alerts": [],
  "boats": [
   {
@@ -14,5 +14,5 @@
    "cancelled": false
   }
  ],
- "verdict": "warn"
+ "verdict": "ok"
 }
