@@ -1,17 +1,12 @@
 {
- "updated": "2026-12-30T01:32+01:00",
+ "updated": "2026-12-30T08:16+01:00",
  "date": "2026-12-30",
  "reasons": [],
  "notes": [],
- "wind": 10,
+ "wind": 9,
  "gust": 14,
  "feels": -4,
- "alerts": [
-  {
-   "level": "yellow",
-   "event": "Kuling"
-  }
- ],
+ "alerts": [],
  "boats": [
   {
    "time": "09:20",
@@ -19,5 +14,5 @@
    "cancelled": false
   }
  ],
- "verdict": "warn"
+ "verdict": "ok"
 }
