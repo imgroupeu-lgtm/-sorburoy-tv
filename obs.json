@@ -1,27 +1,28 @@
 {
- "updated": "2027-01-01T02:58:49+00:00",
+ "updated": "2027-01-01T10:45:10+00:00",
  "stations": [
   {
    "id": "SN71850",
    "name": "Halten fyr",
+   "speed": 11.4,
+   "time": "2027-01-01T10:40:00.000Z",
+   "gust": 12.8,
    "errors": [
-    "wind_speed: TimeoutError",
-    "max(wind_speed_of_gust PT10M): TimeoutError",
-    "max(wind_speed_of_gust PT1H): TimeoutError",
-    "wind_from_direction: TimeoutError",
-    "air_temperature: TimeoutError"
-   ]
+    "wind_from_direction: IndexError"
+   ],
+   "temp": 3.3
   },
   {
    "id": "SN65930",
    "name": "Bogøya",
+   "speed": 4.7,
+   "time": "2027-01-01T10:40:00.000Z",
+   "gust": 6.2,
    "errors": [
-    "wind_speed: TimeoutError",
-    "max(wind_speed_of_gust PT10M): TimeoutError",
-    "max(wind_speed_of_gust PT1H): TimeoutError",
-    "wind_from_direction: HTTP 503 upstream connect error or disconnect/reset before headers. reset reason: connection timeout",
-    "air_temperature: TimeoutError"
-   ]
+    "max(wind_speed_of_gust PT1H): HTTP 412 {\n  \"@context\" : \"https://frost.met.no/schema\",\n  \"@type\" : \"ErrorResponse\",\n  \"apiVersion\" : \"v0\",\n  \"license\" : \"https://creativecommons.org/licenses/by/3.0/n"
+   ],
+   "dir": 138,
+   "temp": 3
   }
  ]
 }
